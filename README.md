@@ -41,6 +41,7 @@ Create a `.env` file in the project folder:
 
 ```
 GROQ_API_KEY=your_key_here
+
 ```
 
 Then start the app:
