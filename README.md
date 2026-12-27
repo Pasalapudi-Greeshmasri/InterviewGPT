@@ -51,10 +51,6 @@ streamlit run app.py
 
 Never commit your API key. Keep it in the `.env` file, which is listed in `.gitignore`.
 
-## Screenshots
-
-Screenshots of the app will be added here.
-
 ## Built during
 
 Gen AI with Prompt Engineering internship, Datavalley India Pvt. Ltd. (in collaboration with APSCHE), 2026.
